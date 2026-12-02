@@ -1,3 +1,15 @@
+# How to build and compile.
+## Download and extract toolchain: **clang-r547379**. 
+```git clone https://github.com/msft-mirror-aosp/platform.prebuilts.clang.host.linux-x86.git```
+```
+mkdir /mnt/disk/valeryn_xiaomi_sm6115/toolchain && \
+   unzip platform.prebuilts.clang.host.linux-x86-master.zip -d /mnt/disk/valeryn_xiaomi_sm6115/toolchain
+```
+## Run build.sh
+```./build.sh```
+### Compiled kernel: **out/arch/arm64/boot/Image**
+### Compiled modules .ko: **out/drivers**
+
 Linux kernel
 ============
 
@@ -17,15 +29,3 @@ See Documentation/00-INDEX for a list of what is contained in each file.
 Please read the Documentation/process/changes.rst file, as it contains the
 requirements for building and running the kernel, and information about
 the problems which may result by upgrading your kernel.
-
-# How to build and compile.
-## Download and extract toolchain: **clang-r547379**. 
-```git clone https://github.com/msft-mirror-aosp/platform.prebuilts.clang.host.linux-x86.git```
-```
-mkdir /mnt/disk/valeryn_xiaomi_sm6115/toolchain && \
-   unzip platform.prebuilts.clang.host.linux-x86-master.zip -d /mnt/disk/valeryn_xiaomi_sm6115/toolchain
-```
-## Run build.sh
-```./build.sh```
-### Compiled kernel: **out/arch/arm64/boot/Image**
-### Compiled modules .ko: **out/drivers**
