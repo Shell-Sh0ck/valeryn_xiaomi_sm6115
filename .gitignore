@@ -141,4 +141,5 @@ kernel/configs/android-*.cfg
 Android.bp
 
 # Object directory
+toolchain/*
 out/
