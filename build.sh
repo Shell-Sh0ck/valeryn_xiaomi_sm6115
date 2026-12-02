@@ -4,10 +4,10 @@ ARGS="ARCH=arm64 SUBARCH=arm64 O=out CC=clang LLVM=1 LLVM_IAS=1 CLANG_TRIPLE=aar
 WNO="KCFLAGS=-Wno-error=incompatible-function-pointer-types"
 
 rm -r ./out
-echo -e "\033[34mDirectory :out: success deleted.------------------------------------------------------\033[0m"
+echo "\033[34mDirectory :out: success deleted.------------------------------------------------------\033[0m"
 make $ARGS mrproper
-echo -e "\033[34m------------------------------------------------------\033[0m"
+echo "\033[34m------------------------------------------------------\033[0m"
 make $ARGS "vendor/fullnethunter-chime-stock_defconfig"
-echo -e "\033[34m------------------------------------------------------\033[0m"
+echo "\033[34m------------------------------------------------------\033[0m"
 #make $ARGS menuconfig
 make $ARGS $WNO -j$(nproc)
