@@ -8,6 +8,7 @@ echo "\033[34mDirectory :out: success deleted.----------------------------------
 make $ARGS mrproper
 echo "\033[34m------------------------------------------------------\033[0m"
 make $ARGS "vendor/fullnethunter-chime-stock_defconfig"
+#make $ARGS "vendor/chime-stock_defconfig"
 echo "\033[34m------------------------------------------------------\033[0m"
-#make $ARGS menuconfig
+make $ARGS menuconfig
 make $ARGS $WNO -j$(nproc)
